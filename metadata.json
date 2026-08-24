@@ -1,0 +1,6 @@
+{
+  "name": "FarmPulse Farm Management",
+  "description": "Comprehensive full-stack farm management application for tracking crops, fields, expenses, irrigation, fertilizer usage, harvest yields, workers, and farm profitability.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
